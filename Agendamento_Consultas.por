@@ -24,14 +24,14 @@ programa {
       escreva("opcao invalida !!")
     }
         se (opcao == 2){
-      escreva("esses sao os horarios disponiveis do dr.gustavo :\n")
-      escreva("9h\n")
-      escreva("10h\n")
-      escreva("12h\n")
-      escreva("13h\n")
-      escreva("15h\n")
-      escreva("qual voce deseja ?\n")
-      leia(horarios_disponiveis)
+         escreva("esses sao os horarios disponiveis do dr.gustavo :\n")
+         escreva("9h\n")
+         escreva("10h\n")
+         escreva("12h\n")
+         escreva("13h\n")
+         escreva("15h\n")
+         escreva("qual voce deseja ?\n")
+        leia(horarios_disponiveis)
     }senao{
       escreva("opcao invalida !!")
     }
